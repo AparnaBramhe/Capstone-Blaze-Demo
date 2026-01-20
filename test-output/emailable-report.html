@@ -1,0 +1,44 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "https://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<title>TestNG Report</title>
+<style type="text/css">table {margin-bottom:10px;border-collapse:collapse;empty-cells:show}th,td {border:1px solid #009;padding:.25em .5em}th {vertical-align:bottom}td {vertical-align:top}table a {font-weight:bold}.stripe td {background-color: #E6EBF9}.num {text-align:right}.passedodd td {background-color: #3F3}.passedeven td {background-color: #0A0}.skippedodd td {background-color: #DDD}.skippedeven td {background-color: #CCC}.failedodd td,.attn {background-color: #F33}.failedeven td,.stripe .attn {background-color: #D00}.stacktrace {white-space:pre;font-family:monospace}.totop {font-size:85%;text-align:center;border-bottom:2px solid #000}.invisible {display:none}</style>
+</head>
+<body>
+<table>
+<tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
+<tr><th colspan="8">Suite</th></tr>
+<tr><td><a href="#t0">Test</a></td><td class="num">8</td><td class="num">0</td><td class="num">0</td><td class="num attn">3</td><td class="num">101,837</td><td></td><td></td></tr>
+</table>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="3">com.blazedemo.tests.FlightBookingTest</td><td><a href="#m0">TC07_blankCreditCard</a></td><td rowspan="1">1768748736533</td><td rowspan="1">6066</td></tr><tr class="failedeven"><td><a href="#m1">TC08_invalidCreditCard</a></td><td rowspan="1">1768748745641</td><td rowspan="1">4640</td></tr><tr class="failedeven"><td><a href="#m2">TC09_sameDepartureAndDestinationCity</a></td><td rowspan="1">1768748753529</td><td rowspan="1">20329</td></tr><tr><th colspan="4">Test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="8">com.blazedemo.tests.FlightBookingTest</td><td><a href="#m3">TC01_verifyHomepage</a></td><td rowspan="1">1768748676647</td><td rowspan="1">34</td></tr><tr class="passedeven"><td><a href="#m4">TC02_verifyFromCityDropdown</a></td><td rowspan="1">1768748683087</td><td rowspan="1">60</td></tr><tr class="passedeven"><td><a href="#m5">TC03_verifyToCityDropdown</a></td><td rowspan="1">1768748688456</td><td rowspan="1">37</td></tr><tr class="passedeven"><td><a href="#m6">TC04_searchWithValidCities</a></td><td rowspan="1">1768748690967</td><td rowspan="1">991</td></tr><tr class="passedeven"><td><a href="#m7">TC05_completeFlightBooking</a></td><td rowspan="1">1768748694047</td><td rowspan="1">4344</td></tr><tr class="passedeven"><td><a href="#m8">TC06_multipleBookings</a></td><td rowspan="3">1768748714695</td><td rowspan="3">6417</td></tr><tr class="passedeven"><td><a href="#m9">TC06_multipleBookings</a></td></tr><tr class="passedeven"><td><a href="#m10">TC06_multipleBookings</a></td></tr></tbody>
+</table>
+<h2>Test</h2><h3 id="m0">com.blazedemo.tests.FlightBookingTest#TC07_blankCreditCard</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Booking not confirmed due to blank card details expected [false] but found [true]
+	at com.blazedemo.tests.FlightBookingTest.TC07_blankCreditCard(FlightBookingTest.java:110)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">com.blazedemo.tests.FlightBookingTest#TC08_invalidCreditCard</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Booking not confirmed due to invalid card details expected [false] but found [true]
+	at com.blazedemo.tests.FlightBookingTest.TC08_invalidCreditCard(FlightBookingTest.java:122)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">com.blazedemo.tests.FlightBookingTest#TC09_sameDepartureAndDestinationCity</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.NoSuchElementException: Cannot locate option with text: Boston
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.39.0&apos;, revision: &apos;126f156aee&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:397)
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:125)
+	at com.blazedemo.pages.HomePage.selectCities(HomePage.java:45)
+	at com.blazedemo.tests.FlightBookingTest.TC09_sameDepartureAndDestinationCity(FlightBookingTest.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">com.blazedemo.tests.FlightBookingTest#TC01_verifyHomepage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">com.blazedemo.tests.FlightBookingTest#TC02_verifyFromCityDropdown</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">com.blazedemo.tests.FlightBookingTest#TC03_verifyToCityDropdown</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">com.blazedemo.tests.FlightBookingTest#TC04_searchWithValidCities</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">com.blazedemo.tests.FlightBookingTest#TC05_completeFlightBooking</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">com.blazedemo.tests.FlightBookingTest#TC06_multipleBookings</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th><th>Parameter #5</th><th>Parameter #6</th><th>Parameter #7</th><th>Parameter #8</th><th>Parameter #9</th><th>Parameter #10</th></tr><tr class="param stripe"><td>Neil Rathod</td><td>102, JM Road</td><td>Pune</td><td>Maharashtra</td><td>343592</td><td>Diner&apos;s Club</td><td>357832673257</td><td>10</td><td>2020</td><td>Neil R</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">com.blazedemo.tests.FlightBookingTest#TC06_multipleBookings</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th><th>Parameter #5</th><th>Parameter #6</th><th>Parameter #7</th><th>Parameter #8</th><th>Parameter #9</th><th>Parameter #10</th></tr><tr class="param stripe"><td>Neha Verma</td><td>103, TM Nagar</td><td>Chennai</td><td>Tamilnadu</td><td>897431</td><td>Visa</td><td>157832673253</td><td>2</td><td>2021</td><td>Neha V</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">com.blazedemo.tests.FlightBookingTest#TC06_multipleBookings</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th><th>Parameter #5</th><th>Parameter #6</th><th>Parameter #7</th><th>Parameter #8</th><th>Parameter #9</th><th>Parameter #10</th></tr><tr class="param stripe"><td>Meera Sharma</td><td>101, MG Road</td><td>Mumbai</td><td>Maharashtra</td><td>456734</td><td>American Express</td><td>457832673256</td><td>8</td><td>2023</td><td>Meera S</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+</body>
+</html>
